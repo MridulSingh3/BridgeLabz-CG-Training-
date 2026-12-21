@@ -1,8 +1,12 @@
+import java.util.*;
+
 public class Smart_Thermostat_Seasonal_Energy_Mode_Selector {
     public static void main(String[] args) {
 
-        char season = 'S';
-        int temp = 26;
+        Scanner sc = new Scanner(System.in);
+
+        char season = sc.next().charAt(0);
+        int temp = sc.nextInt();
 
         String mode = "";
 
