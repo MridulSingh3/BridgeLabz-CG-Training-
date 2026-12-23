@@ -13,7 +13,7 @@ public class Grid_Row_Zero_Cleaner {
             for (int j = 0; j < m; j++) {
                 if (arr[i][j] == 0) {
                     row[i] = true;
-                    col[i] = true;
+                    col[j] = true;
                 }
             }
         }
